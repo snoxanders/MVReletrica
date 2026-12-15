@@ -10,9 +10,10 @@ const jsonLdData = JSON.stringify({
   email: "geral.mvreletricidade@gmail.com",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Rua Padre Cruz Nº49",
-    addressLocality: "Famões",
-    addressRegion: "Lisboa",
+    streetAddress: "Rua Carlos Alberto Pinto de Abreu, Nº78, 7ºD",
+    postalCode: "3040-245",
+    addressLocality: "Coimbra",
+    addressRegion: "Coimbra",
     addressCountry: "PT",
   },
   areaServed: [

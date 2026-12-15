@@ -7,7 +7,7 @@ export const company = {
     "Fernando Luis Vieira",
     "Vitor Eduardo Gomes Rodrigues",
   ],
-  address: "Rua Padre Cruz Nº49, Famões",
+  address: "Rua Carlos Alberto Pinto de Abreu, Nº78, 7ºD, 3040-245 Coimbra",
   phone: "+351 927 769 445",
   phoneRaw: "351927769445",
   phoneDisplay: "927 769 445",

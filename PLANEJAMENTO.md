@@ -6,7 +6,7 @@
 |-------|-------|
 | **Nome da Empresa** | MVR - Remodelações e Eletricidade |
 | **Responsável** | André da Silva Mota |
-| **Morada** | Rua Padre Cruz Nº49, Famões |
+| **Morada** | Rua Carlos Alberto Pinto de Abreu, Nº78, 7ºD, 3040-245 Coimbra |
 | **Telefone** | 927 769 445 |
 | **Email** | geral.mvreletricidade@gmail.com |
 | **WhatsApp** | 927 769 445 |
@@ -191,7 +191,7 @@
 - Telefone: 927 769 445 (link clickável)
 - WhatsApp: 927 769 445 (link direto)
 - Email: geral.mvreletricidade@gmail.com
-- Morada: Rua Padre Cruz Nº49, Famões
+- Morada: Rua Carlos Alberto Pinto de Abreu, Nº78, 7ºD, 3040-245 Coimbra
 - Google Maps embed (iframe)
 
 ---
