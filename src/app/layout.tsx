@@ -10,12 +10,14 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "MVR - Remodelações e Eletricidade em Lisboa | Orçamentos Grátis",
+  title: "MVR - Remodelações e Eletricidade em Lisboa e Coimbra | Orçamentos Grátis",
   description:
-    "Serviços profissionais de eletricidade e remodelação em Lisboa. Instalações elétricas, remodelação de apartamentos, cozinhas e casas de banho. Peça orçamento grátis.",
+    "Serviços profissionais de eletricidade e remodelação em Lisboa e Coimbra. Instalações elétricas, remodelação de apartamentos, cozinhas e casas de banho. Peça orçamento grátis.",
   keywords: [
     "eletricista lisboa",
+    "eletricista coimbra",
     "remodelação apartamento lisboa",
+    "remodelação apartamento coimbra",
     "remodelação cozinha",
     "remodelação casa de banho",
     "instalação elétrica",
@@ -23,11 +25,12 @@ export const metadata: Metadata = {
     "remodelação odivelas",
     "eletricista amadora",
     "remodelações lisboa",
+    "remodelações coimbra",
     "obras e remodelações",
   ],
   authors: [{ name: "MVR - Remodelações e Eletricidade" }],
   openGraph: {
-    title: "MVR - Remodelações e Eletricidade em Lisboa",
+    title: "MVR - Remodelações e Eletricidade em Lisboa e Coimbra",
     description:
       "Transformamos espaços com soluções elétricas e remodelações profissionais. Peça orçamento grátis.",
     type: "website",
@@ -44,7 +47,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "MVR - Remodelações e Eletricidade em Lisboa",
+    title: "MVR - Remodelações e Eletricidade em Lisboa e Coimbra",
     description:
       "Serviços profissionais de eletricidade e remodelação. Peça orçamento grátis.",
     images: ["/images/og-image.png"],

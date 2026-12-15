@@ -79,7 +79,7 @@
 
 - **Background:** Imagem de obra/remodelação com overlay gradient escuro
 - **Headline:** "Remodelação e Eletricidade com Qualidade e Confiança"
-- **Subheadline:** "Transformamos espaços com soluções elétricas e remodelações profissionais em Lisboa e arredores."
+- **Subheadline:** "Transformamos espaços com soluções elétricas e remodelações profissionais em Lisboa, Coimbra e arredores."
 - **CTA Primário:** "Pedir Orçamento" (botão laranja grande)
 - **CTA Secundário:** "Ver Trabalhos" (botão outline branco)
 - **Mobile:** CTA fixo/sticky no bottom da tela
@@ -144,12 +144,12 @@
 **Título:** "Sobre a MVR"
 
 **Texto:**
-> Com anos de experiência em eletricidade e remodelação, a MVR é uma referência em Lisboa e arredores. Liderada por André da Silva Mota, a nossa equipa combina conhecimento técnico com atenção ao detalhe para transformar cada espaço.
+> Com anos de experiência em eletricidade e remodelação, a MVR é uma referência em Lisboa, Coimbra e arredores. Liderada por André da Silva Mota, a nossa equipa combina conhecimento técnico com atenção ao detalhe para transformar cada espaço.
 
 **Elementos:**
 - Foto da equipa/técnico (placeholder)
 - Badges de confiança (anos de experiência, projetos realizados, clientes satisfeitos)
-- Área de atuação: Lisboa, Famões, Odivelas, Amadora, Sintra e arredores
+- Área de atuação: Lisboa, Coimbra, Famões, Odivelas, Amadora, Sintra e arredores
 
 ---
 
@@ -221,9 +221,9 @@
 ### Meta Tags
 
 ```html
-<title>MVR - Remodelações e Eletricidade em Lisboa | Orçamentos Grátis</title>
-<meta name="description" content="Serviços profissionais de eletricidade e remodelação em Lisboa. Instalações elétricas, remodelação de apartamentos, cozinhas e casas de banho. Peça orçamento grátis." />
-<meta name="keywords" content="eletricista lisboa, remodelação apartamento lisboa, remodelação cozinha, instalação elétrica, eletricista famões, remodelação odivelas" />
+<title>MVR - Remodelações e Eletricidade em Lisboa e Coimbra | Orçamentos Grátis</title>
+<meta name="description" content="Serviços profissionais de eletricidade e remodelação em Lisboa e Coimbra. Instalações elétricas, remodelação de apartamentos, cozinhas e casas de banho. Peça orçamento grátis." />
+<meta name="keywords" content="eletricista lisboa, eletricista coimbra, remodelação apartamento lisboa, remodelação cozinha, instalação elétrica, eletricista famões, remodelação odivelas" />
 ```
 
 ### Estrutura Semântica

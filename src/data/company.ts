@@ -15,6 +15,7 @@ export const company = {
   whatsapp: "351927769445",
   serviceArea: [
     "Lisboa",
+    "Coimbra",
     "Famões",
     "Odivelas",
     "Amadora",
@@ -24,5 +25,5 @@ export const company = {
     "Oeiras",
   ],
   mapEmbedUrl:
-    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3110.5!2d-9.22!3d38.78!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzjCsDQ2JzQ4LjAiTiA5wrAxMyIxMi4wIlc!5e0!3m2!1spt-PT!2spt!4v1",
+    "https://www.google.com/maps/embed?pb=!1m3!2m1!1sRua+Carlos+Alberto+Pinto+de+Abreu+78,+3040-245+Coimbra,+Portugal!6i16!3m1!1spt-PT!5m1!1spt-PT",
 };

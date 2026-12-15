@@ -15,7 +15,7 @@ const badges = [
   { icon: MdHandyman, label: "10+ Anos de Experiência" },
   { icon: MdVerified, label: "Trabalho Certificado" },
   { icon: MdGroups, label: "Equipa Profissional" },
-  { icon: MdLocationOn, label: "Lisboa e Arredores" },
+  { icon: MdLocationOn, label: "Lisboa, Coimbra e Arredores" },
 ];
 
 export default function About() {
@@ -65,7 +65,7 @@ export default function About() {
             <p className="text-text-secondary leading-relaxed mb-4">
               Com mais de 10 anos de experiência em eletricidade e remodelação,
               a <strong className="text-navy">MVR - Remodelações e Eletricidade</strong>{" "}
-              é uma referência de qualidade em Lisboa e arredores.
+              é uma referência de qualidade em Lisboa, Coimbra e arredores.
             </p>
             <p className="text-text-secondary leading-relaxed mb-4">
               Liderada pelos sócios{" "}

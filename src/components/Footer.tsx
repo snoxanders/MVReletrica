@@ -24,8 +24,8 @@ export default function Footer() {
               <span className="font-bold text-lg">MVR</span>
             </div>
             <p className="text-white/60 text-sm leading-relaxed mb-6">
-              Serviços profissionais de eletricidade e remodelação em Lisboa e
-              arredores. Qualidade e confiança em cada projeto.
+              Serviços profissionais de eletricidade e remodelação em Lisboa,
+              Coimbra e arredores. Qualidade e confiança em cada projeto.
             </p>
           </div>
 

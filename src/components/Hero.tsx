@@ -45,7 +45,7 @@ export default function Hero() {
         >
           <span className="w-2 h-2 bg-orange rounded-full animate-pulse" />
           <span className="text-white/90 text-sm font-medium">
-            Serviços profissionais em Lisboa e arredores
+            Serviços profissionais em Lisboa, Coimbra e arredores
           </span>
         </motion.div>
 

@@ -5,7 +5,7 @@ const jsonLdData = JSON.stringify({
   "@type": "LocalBusiness",
   name: "MVR - Remodelações e Eletricidade",
   description:
-    "Serviços profissionais de eletricidade e remodelação em Lisboa e arredores.",
+    "Serviços profissionais de eletricidade e remodelação em Lisboa, Coimbra e arredores.",
   telephone: "+351927769445",
   email: "geral.mvreletricidade@gmail.com",
   address: {
@@ -18,6 +18,7 @@ const jsonLdData = JSON.stringify({
   },
   areaServed: [
     "Lisboa",
+    "Coimbra",
     "Famões",
     "Odivelas",
     "Amadora",
